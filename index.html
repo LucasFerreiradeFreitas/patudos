@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patudos — Seu pet, nossa paixão</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Nunito:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ─── NAV ─── -->
+    <nav>
+      <a href="#" class="nav-logo">
+        <img
+          src="assets/logo-patudos.png"
+          alt="Logo da Empresa"
+          width="150px"
+        />
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li>
+          <a href="tel:+5500000000000" class="nav-cta">Agendar consulta</a>
+        </li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- ─── HERO ─── -->
+    <section style="margin-top: 70px; background: var(--bg)">
+      <div class="hero">
+        <div class="fade-in">
+          <div class="hero-tag">
+            <span class="hero-tag-dot"></span> Hospital veterinário 24h
+          </div>
+          <h1>Cuidado completo<br />para o seu <span>melhor amigo</span></h1>
+          <p class="hero-desc">
+            Do banho e tosa às cirurgias de alta complexidade, o Patudos está
+            sempre pronto para cuidar do seu pet com dedicação e amor.
+          </p>
+          <div class="hero-buttons">
+            <a href="#contato" class="btn-primary">Agendar consulta</a>
+            <a href="#servicos" class="btn-outline">Ver serviços</a>
+          </div>
+        </div>
+
+        <!-- Imagem do hero -->
+        <div class="hero-visual fade-in">
+          <div class="hero-img-slot">
+            <img src="assets/cao-feliz.png" alt="Pet feliz" />
+            <div class="img-ph">
+              <svg
+                width="44"
+                height="44"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <polyline points="21 15 16 10 5 21" />
+              </svg>
+              <span>Foto de cão ou gato<br />840 × 960 px</span>
+            </div>
+          </div>
+
+          <!-- Card flutuante de status -->
+          <div class="hero-float-card">
+            <div class="float-dot"></div>
+            <div class="float-text">
+              <strong>Plantão ativo agora</strong>
+              <span>Hospital 24h — todos os dias</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── STRIP ─── -->
+    <div class="strip">
+      <p>
+        <strong>Urgência &amp; Emergência:</strong> atendimento imediato, 24
+        horas por dia, todos os dias do ano.
+      </p>
+    </div>
+
+    <!-- ─── SERVIÇOS ─── -->
+    <section class="services" id="servicos">
+      <div class="section-header fade-in">
+        <span class="section-label">O que oferecemos</span>
+        <h2>Serviços completos para o seu pet</h2>
+        <p>
+          Tudo que o seu animal precisa em um só lugar, com equipe especializada
+          e estrutura completa.
+        </p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card featured fade-in">
+          <div class="service-icon-wrap">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="3" />
+              <line x1="12" y1="8" x2="12" y2="16" />
+              <line x1="8" y1="12" x2="16" y2="12" />
+            </svg>
+          </div>
+          <div class="service-name">Hospital 24h</div>
+          <div class="service-desc">
+            Plantão permanente com médicos veterinários prontos para qualquer
+            emergência, a qualquer hora do dia ou da noite.
+          </div>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon-wrap">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
+          </div>
+          <div class="service-name">Urgência e Emergência</div>
+          <div class="service-desc">
+            Atendimento prioritário para casos críticos. Triagem rápida e equipe
+            preparada para situações de risco.
+          </div>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon-wrap">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"
+              />
+              <path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4" />
+              <circle cx="20" cy="10" r="2" />
+            </svg>
+          </div>
+          <div class="service-name">Consultas</div>
+          <div class="service-desc">
+            Consultas de rotina e especializadas com veterinários experientes,
+            para manter a saúde do seu pet em dia.
+          </div>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon-wrap">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"
+              />
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+            </svg>
+          </div>
+          <div class="service-name">Animais Silvestres</div>
+          <div class="service-desc">
+            Atendimento especializado para répteis, aves, roedores e outros
+            animais silvestres, com profissionais capacitados.
+          </div>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon-wrap">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m18 2 4 4" />
+              <path d="m17 7 3-3" />
+              <path
+                d="M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5"
+              />
+              <path d="m9 11 4 4" />
+              <path d="m5 19-3 3" />
+              <path d="m14 4 6 6" />
+            </svg>
+          </div>
+          <div class="service-name">Vacinas</div>
+          <div class="service-desc">
+            Calendário vacinal completo para cães, gatos e animais exóticos, com
+            registro e controle de reforços.
+          </div>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon-wrap">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="6" cy="6" r="3" />
+              <path d="M8.12 8.12 12 12" />
+              <path d="M20 4 8.12 15.88" />
+              <circle cx="18" cy="18" r="3" />
+              <path d="M11.5 15.5 16 20" />
+            </svg>
+          </div>
+          <div class="service-name">Cirurgias</div>
+          <div class="service-desc">
+            Centro cirúrgico equipado para procedimentos eletivos e de
+            emergência, com anestesia segura e acompanhamento pós-operatório.
+          </div>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon-wrap">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.35-4.35" />
+              <line x1="11" y1="8" x2="11" y2="14" />
+              <line x1="8" y1="11" x2="14" y2="11" />
+            </svg>
+          </div>
+          <div class="service-name">Exames</div>
+          <div class="service-desc">
+            Laboratório próprio, raio-x, ultrassom e outros exames de imagem
+            para diagnósticos precisos e ágeis.
+          </div>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon-wrap">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M6 8.5a4.5 4.5 0 0 1 9 0v.5h1a2 2 0 1 1 0 4h-1v1.5a4.5 4.5 0 0 1-9 0V13H5a2 2 0 1 1 0-4h1z"
+              />
+            </svg>
+          </div>
+          <div class="service-name">Banho e Tosa</div>
+          <div class="service-desc">
+            Banho, tosa higiênica e artística realizados por profissionais
+            especializados, em ambiente seguro e acolhedor.
+          </div>
+        </div>
+
+        <div class="service-card fade-in">
+          <div class="service-icon-wrap">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
+          </div>
+          <div class="service-name">Internamento</div>
+          <div class="service-desc">
+            Área de internação com monitoramento constante, conforto e cuidados
+            intensivos para a recuperação do seu pet.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── GALERIA ─── -->
+    <section class="gallery" id="galeria">
+      <div class="section-header fade-in">
+        <span class="section-label">Nossos pacientes</span>
+        <h2>Todos são bem-vindos aqui</h2>
+        <p>Cuidamos de cães, gatos, pássaros, répteis e muito mais.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-photo fade-in">
+          <img src="assets/cachorro.jpg" alt="Cachorro no Patudos" />
+          <div class="img-ph">
+            <svg
+              width="32"
+              height="32"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg>
+            <span>Foto de cachorro<br />400 × 530 px</span>
+          </div>
+          <div class="gallery-label">Cachorros</div>
+        </div>
+
+        <div class="gallery-photo fade-in">
+          <img src="assets/gato.jpg" alt="Gato no Patudos" />
+          <div class="img-ph">
+            <svg
+              width="32"
+              height="32"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg>
+            <span>Foto de gato<br />400 × 530 px</span>
+          </div>
+          <div class="gallery-label">Gatos</div>
+        </div>
+
+        <div class="gallery-photo fade-in">
+          <img src="assets/silvestre.jpg" alt="Animal silvestre no Patudos" />
+          <div class="img-ph">
+            <svg
+              width="32"
+              height="32"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg>
+            <span>Foto de silvestre<br />400 × 530 px</span>
+          </div>
+          <div class="gallery-label">Silvestres</div>
+        </div>
+
+        <div class="gallery-photo fade-in">
+          <img src="assets/banho.jpg" alt="Pet no banho e tosa" />
+          <div class="img-ph">
+            <svg
+              width="32"
+              height="32"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <polyline points="21 15 16 10 5 21" />
+            </svg>
+            <span>Banho e tosa<br />400 × 530 px</span>
+          </div>
+          <div class="gallery-label">Banho e Tosa</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SOBRE / POR QUE PATUDOS ─── -->
+    <section class="why" id="sobre">
+      <div class="why-inner">
+        <div class="why-text-col">
+          <span class="section-label">Por que o Patudos</span>
+          <h2>Seu pet merece o melhor cuidado</h2>
+          <p>
+            Somos mais do que um petshop. Somos um hospital veterinário completo
+            que entende que cada animal é único e especial.
+          </p>
+          <div class="why-items">
+            <div class="why-item fade-in">
+              <div class="why-item-icon">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                </svg>
+              </div>
+              <div class="why-item-text">
+                <strong>Plantão 24 horas</strong>
+                <span
+                  >Estamos sempre disponíveis, incluindo fins de semana e
+                  feriados.</span
+                >
+              </div>
+            </div>
+            <div class="why-item fade-in">
+              <div class="why-item-icon">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <div class="why-item-text">
+                <strong>Equipe especializada</strong>
+                <span
+                  >Veterinários com formação em diversas especialidades.</span
+                >
+              </div>
+            </div>
+            <div class="why-item fade-in">
+              <div class="why-item-icon">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <div class="why-item-text">
+                <strong>Estrutura completa</strong>
+                <span
+                  >Centro cirúrgico, laboratório, internação e muito mais em um
+                  só lugar.</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Imagem + números -->
+        <div class="fade-in">
+          <div class="why-img-slot">
+            <img
+              src="assets/atendimento.jpg"
+              alt="Veterinário atendendo pet no Patudos"
+            />
+            <div class="img-ph">
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <polyline points="21 15 16 10 5 21" />
+              </svg>
+              <span>Vet com pet<br />600 × 380 px</span>
+            </div>
+          </div>
+          <div class="why-stats-row">
+            <div class="why-stat-card">
+              <div class="why-stat-num">24h</div>
+              <div class="why-stat-label">Atendimento ininterrupto</div>
+            </div>
+            <div class="why-stat-card">
+              <div class="why-stat-num">+9</div>
+              <div class="why-stat-label">Serviços disponíveis</div>
+            </div>
+            <div class="why-stat-card">
+              <div class="why-stat-num">100%</div>
+              <div class="why-stat-label">Foco no bem-estar</div>
+            </div>
+            <div class="why-stat-card">
+              <div class="why-stat-num">1 lugar</div>
+              <div class="why-stat-label">Tudo que seu pet precisa</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── CONTATO ─── -->
+    <section class="contact" id="contato">
+      <div class="section-header fade-in">
+        <span class="section-label">Fale conosco</span>
+        <h2>Estamos prontos para te atender</h2>
+        <p>
+          Entre em contato ou venha nos visitar. Estamos sempre de portas
+          abertas.
+        </p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <div class="contact-block fade-in">
+            <h3>Informações de contato</h3>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.09h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.69a16 16 0 0 0 6.22 6.22l.92-.84a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.9 16.92z"
+                  />
+                </svg>
+              </div>
+              <div class="contact-item-text">
+                <strong>Telefone / WhatsApp</strong>
+                <span>(00) 00000-0000</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <div class="contact-item-text">
+                <strong>Horário de funcionamento</strong>
+                <span>Hospital 24h — todos os dias</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="contact-item-text">
+                <strong>Endereço</strong>
+                <span>Rua Exemplo, 000 — Recife, PE</span>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top: 28px">
+            <a
+              href="tel:+5500000000000"
+              class="btn-primary"
+              style="width: 100%; text-align: center; display: block"
+              >Ligar agora</a
+            >
+          </div>
+        </div>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7903.08722980848!2d-34.832177758782954!3d-7.942638499999748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ab3d22ce5ea713%3A0x944b204e5863bf70!2sPATUDOS%20-%20Medicina%20Animal%20Integrada!5e0!3m2!1spt-BR!2sbr!4v1778469973260!5m2!1spt-BR!2sbr"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </section>
+
+    <!-- ─── FOOTER ─── -->
+    <footer>
+      <a href="#" class="nav-logo">
+        <img
+          src="assets/logo-patudos.png"
+          alt="Logo da Empresa"
+          width="150px"
+        />
+      </a>
+      <p class="footer-copy">
+        © 2026 Patudos Petshop &amp; Hospital Veterinário. Todos os direitos
+        reservados.
+      </p>
+      <div class="footer-links">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
